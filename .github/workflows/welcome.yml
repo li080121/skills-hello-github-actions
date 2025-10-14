@@ -1,0 +1,11 @@
+name: Post welcome commentname: Post welcome comment
+
+on:on:
+
+pull_request:pull_request:
+
+types: [opened]types: [opened]
+
+permissions:permissions:
+
+pull-requests: writepull-requests: write
